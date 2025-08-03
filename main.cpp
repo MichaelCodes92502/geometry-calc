@@ -45,7 +45,7 @@ int main() {
                 cin >> length;
                 cout << "Enter the width of the rectangle: ";
                 cin >> width;
-                // Validate length and width
+                // Validate length and width.
                 if (cin.fail() || length < 0 || width < 0) {
                     cout << "Invalid input. Length and width must be non-negative numbers.\n";
                     cin.clear();
